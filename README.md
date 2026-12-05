@@ -1,3 +1,7 @@
+<p align="center"><img src="docs/cover.svg" alt="PyTunnel reverse tunnel research cover" width="100%"></p>
+
+**Media guide:** No real interface recording is published yet. The cover is an editorial project graphic. A future demo should show a local lab endpoint, tunnel connection, one inspected request, and its response, with tokens and hostnames sanitized.
+
 # 🚇 PyTunnel — Reverse Tunnel, SOCKS5 Pivot & HTTP Request Inspector
 
 [![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
